@@ -1,4 +1,4 @@
-# SWYNEX Internship – Task 2: Exploratory Data Analysis
+# SWYNEX Internship : Exploratory Data Analysis
 
 ## Project Overview
 This project focuses on performing Exploratory Data Analysis (EDA) on a retail sales dataset using Microsoft Excel.
